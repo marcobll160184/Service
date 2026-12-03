@@ -61,7 +61,7 @@ h1 {
   letter-spacing: -1.5px;
 }
 
-h1 span, a, #status { color: var(--accent); }
+h1 span, #status { color: var(--accent); }
 h2 { margin: 16px 0 8px; font-size: 19px; }
 small, footer { font-size: 12px; color: var(--muted); }
 
@@ -139,3 +139,21 @@ article p { margin: 0; white-space: pre-wrap; line-height: 1.55; }
 .copy { flex-shrink: 0; font-size: 13px; }
 #status, #wakeStatus { font-size: 13px; }
 footer { margin-top: 12px; text-align: center; }
+
+.manufacturer-results {
+  display: grid;
+  gap: 6px;
+  margin: 8px 0 14px;
+}
+
+.manufacturer-results button {
+  text-align: left;
+}
+
+.manufacturer-results button[aria-pressed=true] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+#details h2 { margin-top: 16px; }
+#searchStatus { color: var(--muted); font-size: 13px; }
